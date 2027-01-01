@@ -2,6 +2,8 @@
 
 Repositório com os materiais de apoio (apresentações em PDF e exemplos/exercícios em Python 3) da disciplina **Programação para Juristas**, ministrada pelo Prof. Matheus Silva ([profmatheus.com](https://profmatheus.com)) na Faculdade de Direito da Universidade NOVA de Lisboa (FDUNL) no segundo semestre de 2020.
 
+> **Acervo didático.** Este repositório preserva as apresentações e os exercícios em Python da disciplina Programação para Juristas, ministrada em 2020 na Faculdade de Direito da Universidade NOVA de Lisboa. O índice abaixo dá acesso aos materiais por aula.
+
 ---
 
 ## 🎯 Objetivos do curso
